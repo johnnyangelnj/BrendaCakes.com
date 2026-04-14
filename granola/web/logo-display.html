@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GranolaBrendaCakes.com — Logo Assets</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --honey: #DAA520; --cinnamon: #8B4513; --oat: #F5DEB3;
+      --cream: #FFFDF5; --gold: #FFD700; --coral: #FF8C69; --dark: #5C3317;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: var(--cream); font-family: 'Lato', sans-serif; color: var(--dark); }
+    header {
+      background: linear-gradient(135deg, #FFF8EC 0%, #FFF3DC 100%);
+      border-bottom: 3px solid var(--honey);
+      padding: 40px 20px; text-align: center;
+    }
+    h1 { font-family:'Playfair Display',serif; font-size:clamp(1.8rem,5vw,3rem); font-weight:900; color:var(--cinnamon); margin-bottom:8px; }
+    .subtitle { color:var(--honey); font-size:.85rem; letter-spacing:4px; text-transform:uppercase; font-weight:700; }
+    main { max-width:900px; margin:0 auto; padding:50px 20px; }
+    .logo-hero { background:white; border-radius:20px; border:2px solid #F0E0C0; padding:50px; text-align:center; margin-bottom:50px; box-shadow:0 8px 30px rgba(218,165,32,.12); }
+    .logo-hero img { max-width:300px; width:100%; filter:drop-shadow(0 4px 20px rgba(139,69,19,.2)); transition:transform .3s; }
+    .logo-hero img:hover { transform:scale(1.03); }
+    .dl-btn { display:inline-block; background:linear-gradient(135deg,var(--honey),var(--cinnamon)); color:white; font-size:.75rem; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; padding:10px 24px; border-radius:30px; text-decoration:none; margin-top:20px; }
+    .palette { display:flex; flex-wrap:wrap; gap:16px; margin-bottom:50px; }
+    .swatch { text-align:center; }
+    .sw { width:80px;height:80px;border-radius:50%;margin:0 auto 8px;box-shadow:0 4px 12px rgba(0,0,0,.1); }
+    .sw-name { font-size:.75rem;font-weight:700; }
+    .sw-hex { font-size:.68rem;color:#999;font-family:monospace; }
+    h2 { font-family:'Playfair Display',serif; font-size:1.5rem; color:var(--dark); border-bottom:2px solid var(--honey); padding-bottom:10px; margin-bottom:28px; }
+    footer { text-align:center; padding:28px; color:#bbb; font-size:.8rem; border-top:1px solid #F0E0C0; margin-top:40px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>GranolaBrendaCakes</h1>
+  <div class="subtitle">✦ Brand Logo Assets ✦</div>
+</header>
+<main>
+  <div class="logo-hero">
+    <img src="logos/granola-logo.svg" alt="GranolaBrendaCakes Logo"/>
+    <br/>
+    <a class="dl-btn" href="logos/granola-logo.svg" download="granola-logo.svg">⬇ Download SVG</a>
+  </div>
+
+  <h2>Brand Color Palette</h2>
+  <div class="palette">
+    <div class="swatch"><div class="sw" style="background:#DAA520;"></div><div class="sw-name">Honey</div><div class="sw-hex">#DAA520</div></div>
+    <div class="swatch"><div class="sw" style="background:#FFD700;"></div><div class="sw-name">Gold</div><div class="sw-hex">#FFD700</div></div>
+    <div class="swatch"><div class="sw" style="background:#F5DEB3; border:1px solid #ddd;"></div><div class="sw-name">Oat</div><div class="sw-hex">#F5DEB3</div></div>
+    <div class="swatch"><div class="sw" style="background:#FF8C69;"></div><div class="sw-name">Coral</div><div class="sw-hex">#FF8C69</div></div>
+    <div class="swatch"><div class="sw" style="background:#8B4513;"></div><div class="sw-name">Cinnamon</div><div class="sw-hex">#8B4513</div></div>
+    <div class="swatch"><div class="sw" style="background:#5C3317;"></div><div class="sw-name">Dark Roast</div><div class="sw-hex">#5C3317</div></div>
+    <div class="swatch"><div class="sw" style="background:#FFFDF5; border:1px solid #eee;"></div><div class="sw-name">Cream</div><div class="sw-hex">#FFFDF5</div></div>
+  </div>
+</main>
+<footer>© 2026 GranolaBrendaCakes.com · Artisan Granola Brand Assets</footer>
+</body>
+</html>

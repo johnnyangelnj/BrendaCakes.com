@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lato:wght@300;400;700&display=swap');
+
+:root {
+  --pink: #FF6EB4;
+  --blue: #64C8FF;
+  --gold: #DAA520;
+  --gold-light: #FFD700;
+  --mint: #7FFFD4;
+  --lavender: #C8A0FF;
+  --coral: #FF8C69;
+  --dark: #3D1A5C;
+  --cream: #FFFDF8;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  color: var(--dark);
+  background-color: var(--cream);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}

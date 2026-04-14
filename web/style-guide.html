@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BrendaCakes — Brand Style Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --pink: #FF6EB4; --blue: #64C8FF; --gold: #DAA520; --gold-light: #FFD700;
+      --mint: #7FFFD4; --lavender: #C8A0FF; --coral: #FF8C69; --dark: #3D1A5C; --cream: #FFFDF8;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: var(--cream); font-family: 'Lato', sans-serif; color: var(--dark); }
+    header { background: var(--dark); color: white; padding: 50px 40px; }
+    header h1 { font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--gold-light); margin-bottom: 8px; }
+    header p { color: #ccc; font-size: 0.9rem; letter-spacing: 2px; }
+    main { max-width: 900px; margin: 0 auto; padding: 60px 30px; }
+    h2 { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--dark);
+         border-left: 4px solid var(--gold); padding-left: 16px; margin: 50px 0 24px; }
+    /* Colors */
+    .palette { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 20px; }
+    .swatch { text-align: center; }
+    .sw { width: 90px; height: 90px; border-radius: 50%; margin: 0 auto 8px; box-shadow: 0 4px 12px rgba(0,0,0,.12); }
+    .sw-name { font-size: .75rem; font-weight: 700; }
+    .sw-hex { font-size: .68rem; color: #888; font-family: monospace; }
+    /* Typography */
+    .type-sample { background: white; border-radius: 12px; padding: 28px; margin-bottom: 16px; border: 1px solid #F0E0F0; }
+    .type-meta { font-size: .75rem; color: #aaa; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 1px; }
+    /* Logo rules */
+    .rules { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    @media (max-width:600px) { .rules { grid-template-columns: 1fr; } }
+    .rule-card { background: white; border-radius: 12px; padding: 24px; border: 1px solid #F0E0F0; }
+    .rule-card h4 { color: var(--pink); font-size: .95rem; margin-bottom: 10px; }
+    .rule-card ul { padding-left: 16px; }
+    .rule-card li { font-size: .85rem; line-height: 1.8; color: #555; }
+    /* Do / Don't */
+    .do { border-top: 4px solid #7FFFD4; }
+    .dont { border-top: 4px solid #FF8C69; }
+    .do h4 { color: #3DAA80; }
+    .dont h4 { color: #E05030; }
+    footer { text-align: center; padding: 30px; color: #bbb; font-size: .8rem; border-top: 1px solid #F0E0F0; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>BrendaCakes — Brand Style Guide</h1>
+  <p>✦ Official Brand Standards · v1.0 · March 2026</p>
+</header>
+<main>
+
+  <h2>Color Palette</h2>
+  <div class="palette">
+    <div class="swatch"><div class="sw" style="background:#FF6EB4;"></div><div class="sw-name">Candy Pink</div><div class="sw-hex">#FF6EB4</div></div>
+    <div class="swatch"><div class="sw" style="background:#64C8FF;"></div><div class="sw-name">Sky Blue</div><div class="sw-hex">#64C8FF</div></div>
+    <div class="swatch"><div class="sw" style="background:#FFD700;"></div><div class="sw-name">Gold</div><div class="sw-hex">#FFD700</div></div>
+    <div class="swatch"><div class="sw" style="background:#DAA520;"></div><div class="sw-name">Deep Gold</div><div class="sw-hex">#DAA520</div></div>
+    <div class="swatch"><div class="sw" style="background:#7FFFD4;"></div><div class="sw-name">Mint</div><div class="sw-hex">#7FFFD4</div></div>
+    <div class="swatch"><div class="sw" style="background:#C8A0FF;"></div><div class="sw-name">Lavender</div><div class="sw-hex">#C8A0FF</div></div>
+    <div class="swatch"><div class="sw" style="background:#FF8C69;"></div><div class="sw-name">Coral</div><div class="sw-hex">#FF8C69</div></div>
+    <div class="swatch"><div class="sw" style="background:#3D1A5C; border:1px solid #ddd;"></div><div class="sw-name">Plum</div><div class="sw-hex">#3D1A5C</div></div>
+    <div class="swatch"><div class="sw" style="background:#FFFDF8; border:1px solid #eee;"></div><div class="sw-name">Cream</div><div class="sw-hex">#FFFDF8</div></div>
+  </div>
+
+  <h2>Typography</h2>
+  <div class="type-sample">
+    <div class="type-meta">Display Font — Playfair Display, serif · Headings & Wordmark</div>
+    <div style="font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:900;color:#3D1A5C;">BrendaCakes</div>
+    <div style="font-family:'Playfair Display',serif;font-size:1.6rem;color:#FF6EB4;">Magic in Every Bite</div>
+    <div style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.2rem;color:#DAA520;">Custom Celebration Cakes</div>
+  </div>
+  <div class="type-sample">
+    <div class="type-meta">Body Font — Lato, sans-serif · UI, Descriptions, Labels</div>
+    <div style="font-family:'Lato',sans-serif;font-size:1rem;line-height:1.7;color:#555;">
+      Handcrafted with love, every BrendaCakes creation is made from scratch using premium ingredients. Whether it's a birthday, wedding, or just a Tuesday — we believe every moment is worth celebrating with something magical.
+    </div>
+  </div>
+
+  <h2>Logo Usage</h2>
+  <div class="rules">
+    <div class="rule-card do">
+      <h4>✓ Do</h4>
+      <ul>
+        <li>Use SVG for print and large-format</li>
+        <li>Maintain 10% clear space all sides</li>
+        <li>Use on white, cream, or light pastel backgrounds</li>
+        <li>Minimum 64px width on screen</li>
+        <li>Use dark Plum on light backgrounds for text</li>
+        <li>Download PNG exports for social media</li>
+      </ul>
+    </div>
+    <div class="rule-card dont">
+      <h4>✗ Don't</h4>
+      <ul>
+        <li>Don't stretch, skew, or rotate the logo</li>
+        <li>Don't recolor or apply filters</li>
+        <li>Don't place on busy/dark photo backgrounds</li>
+        <li>Don't use below 64px</li>
+        <li>Don't separate the unicorn from the wordmark</li>
+        <li>Don't add drop shadows or effects</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Brand Voice</h2>
+  <div class="rule-card" style="margin-top:0;">
+    <ul style="list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;">
+      <li style="font-size:.9rem;color:#555;">✦ Warm and personal</li>
+      <li style="font-size:.9rem;color:#555;">✦ Celebratory and joyful</li>
+      <li style="font-size:.9rem;color:#555;">✦ Handcrafted, never mass-produced</li>
+      <li style="font-size:.9rem;color:#555;">✦ Playful but not childish</li>
+      <li style="font-size:.9rem;color:#555;">✦ Every cake tells a story</li>
+      <li style="font-size:.9rem;color:#555;">✦ Magic in every bite</li>
+    </ul>
+  </div>
+
+</main>
+<footer>© 2026 BrendaCakes.com · Brand Style Guide v1.0</footer>
+</body>
+</html>

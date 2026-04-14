@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="rainbowHorn" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF6EB4"/>
+      <stop offset="25%" style="stop-color:#FFD700"/>
+      <stop offset="50%" style="stop-color:#7FFFD4"/>
+      <stop offset="75%" style="stop-color:#64C8FF"/>
+      <stop offset="100%" style="stop-color:#C8A0FF"/>
+    </linearGradient>
+    <linearGradient id="apronGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6EB4"/>
+      <stop offset="100%" style="stop-color:#C8A0FF"/>
+    </linearGradient>
+    <linearGradient id="maneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6EB4"/>
+      <stop offset="20%" style="stop-color:#FF8C69"/>
+      <stop offset="40%" style="stop-color:#FFD700"/>
+      <stop offset="60%" style="stop-color:#7FFFD4"/>
+      <stop offset="80%" style="stop-color:#64C8FF"/>
+      <stop offset="100%" style="stop-color:#C8A0FF"/>
+    </linearGradient>
+    <filter id="softShadow">
+      <feDropShadow dx="2" dy="3" stdDeviation="4" flood-color="#FF6EB4" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="200" cy="200" r="190" fill="white" stroke="url(#apronGrad)" stroke-width="4"/>
+  <circle cx="200" cy="200" r="185" fill="none" stroke="#FFD700" stroke-width="1.5" stroke-dasharray="8,4"/>
+
+  <!-- Apron body (behind unicorn body) -->
+  <ellipse cx="200" cy="290" rx="75" ry="65" fill="url(#apronGrad)" filter="url(#softShadow)"/>
+  <!-- Apron bib -->
+  <rect x="168" y="215" width="64" height="70" rx="8" fill="url(#apronGrad)"/>
+  <!-- Apron straps -->
+  <path d="M168 220 Q145 200 155 175" stroke="#FF6EB4" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M232 220 Q255 200 245 175" stroke="#C8A0FF" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Apron pocket -->
+  <rect x="182" y="255" width="36" height="28" rx="5" fill="white" fill-opacity="0.4" stroke="white" stroke-width="1.5"/>
+  <!-- Little cake in pocket -->
+  <rect x="188" y="262" width="24" height="14" rx="3" fill="white" fill-opacity="0.7"/>
+  <path d="M190 262 Q200 255 210 262" fill="#FF6EB4" fill-opacity="0.8"/>
+  <!-- Apron text: BrendaCakes -->
+  <text x="200" y="248" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="bold" fill="white" letter-spacing="0.5">BrendaCakes</text>
+
+  <!-- Unicorn body -->
+  <ellipse cx="200" cy="210" rx="55" ry="50" fill="#FFF5F9"/>
+  
+  <!-- Unicorn head -->
+  <ellipse cx="200" cy="155" rx="45" ry="42" fill="#FFF5F9" filter="url(#softShadow)"/>
+
+  <!-- Mane flowing -->
+  <path d="M245 140 Q265 120 255 95 Q245 70 230 80 Q250 100 240 125 Z" fill="url(#maneGrad)" opacity="0.9"/>
+  <path d="M242 155 Q270 145 268 120 Q265 95 248 100 Q262 120 252 148 Z" fill="#64C8FF" opacity="0.8"/>
+  <path d="M240 170 Q272 168 275 145 Q275 125 258 128 Q270 148 258 168 Z" fill="#C8A0FF" opacity="0.7"/>
+
+  <!-- Horn -->
+  <polygon points="200,80 192,125 208,125" fill="url(#rainbowHorn)" filter="url(#softShadow)"/>
+  <!-- Horn shine -->
+  <line x1="197" y1="90" x2="194" y2="118" stroke="white" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Eyes -->
+  <ellipse cx="185" cy="152" rx="7" ry="8" fill="#3D1A5C"/>
+  <ellipse cx="215" cy="152" rx="7" ry="8" fill="#3D1A5C"/>
+  <!-- Eye shine -->
+  <circle cx="188" cy="149" r="2.5" fill="white"/>
+  <circle cx="218" cy="149" r="2.5" fill="white"/>
+  <!-- Eyelashes -->
+  <path d="M178 147 Q180 142 183 145" stroke="#3D1A5C" stroke-width="1.5" fill="none"/>
+  <path d="M180 144 Q183 140 186 143" stroke="#3D1A5C" stroke-width="1.5" fill="none"/>
+  <path d="M222 147 Q220 142 217 145" stroke="#3D1A5C" stroke-width="1.5" fill="none"/>
+  <path d="M220 144 Q217 140 214 143" stroke="#3D1A5C" stroke-width="1.5" fill="none"/>
+
+  <!-- Rosy cheeks -->
+  <ellipse cx="175" cy="163" rx="9" ry="6" fill="#FF6EB4" opacity="0.35"/>
+  <ellipse cx="225" cy="163" rx="9" ry="6" fill="#FF6EB4" opacity="0.35"/>
+
+  <!-- Smile -->
+  <path d="M188 172 Q200 182 212 172" stroke="#FF6EB4" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <ellipse cx="200" cy="166" rx="5" ry="3.5" fill="#FFB6C1"/>
+
+  <!-- Sparkle stars -->
+  <text x="130" y="145" font-size="18" fill="#FFD700">✦</text>
+  <text x="255" y="120" font-size="12" fill="#FF6EB4">✦</text>
+  <text x="145" y="115" font-size="10" fill="#64C8FF">✦</text>
+  <text x="268" y="175" font-size="14" fill="#7FFFD4">✦</text>
+  <text x="120" y="190" font-size="8" fill="#C8A0FF">✦</text>
+
+  <!-- Brand name -->
+  <text x="200" y="345" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold" fill="#FF6EB4" letter-spacing="1">BrendaCakes</text>
+  <text x="200" y="368" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#DAA520" letter-spacing="3">✦ BAKERY ✦</text>
+</svg>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BrendaCakes.com — Logo Assets</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --pink: #FF6EB4;
+      --blue: #64C8FF;
+      --gold: #DAA520;
+      --gold-light: #FFD700;
+      --mint: #7FFFD4;
+      --lavender: #C8A0FF;
+      --coral: #FF8C69;
+      --dark: #3D1A5C;
+      --cream: #FFFDF8;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--cream);
+      font-family: 'Lato', sans-serif;
+      color: var(--dark);
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(135deg, #FFF0F8 0%, #F0F8FF 50%, #F8F0FF 100%);
+      border-bottom: 3px solid var(--gold);
+      padding: 40px 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦';
+      position: absolute; top: 10px; left: 0; right: 0;
+      text-align: center; color: var(--gold-light); font-size: 12px; letter-spacing: 8px;
+      opacity: 0.6;
+    }
+    header::after {
+      content: '✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦';
+      position: absolute; bottom: 10px; left: 0; right: 0;
+      text-align: center; color: var(--gold-light); font-size: 12px; letter-spacing: 8px;
+      opacity: 0.6;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 900;
+      background: linear-gradient(135deg, var(--pink), var(--lavender), var(--blue));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: var(--gold);
+      font-size: 0.85rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    main { max-width: 960px; margin: 0 auto; padding: 60px 20px; }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      color: var(--dark);
+      margin-bottom: 30px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--gold-light);
+      display: flex; align-items: center; gap: 12px;
+    }
+    .section-title span { color: var(--gold); }
+
+    /* Logo showcase */
+    .logo-hero {
+      background: white;
+      border-radius: 24px;
+      border: 2px solid #f0e0f0;
+      padding: 60px 40px;
+      text-align: center;
+      margin-bottom: 60px;
+      box-shadow: 0 8px 40px rgba(255,110,180,0.1);
+      position: relative;
+    }
+    .logo-hero img {
+      max-width: 320px;
+      width: 100%;
+      filter: drop-shadow(0 4px 20px rgba(255,110,180,0.25));
+      transition: transform 0.3s ease;
+    }
+    .logo-hero img:hover { transform: scale(1.03) rotate(-1deg); }
+    .logo-hero .badge {
+      position: absolute; top: 20px; right: 20px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: white; font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase;
+      padding: 6px 14px; border-radius: 20px;
+    }
+
+    /* Size grid */
+    .sizes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 24px;
+      margin-bottom: 60px;
+    }
+    .size-card {
+      background: white;
+      border-radius: 16px;
+      border: 2px solid #f0e0f0;
+      padding: 30px 20px;
+      text-align: center;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+    .size-card::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(255,110,180,0.05), rgba(200,160,255,0.05));
+      opacity: 0; transition: opacity 0.25s;
+    }
+    .size-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(255,110,180,0.2); border-color: var(--pink); }
+    .size-card:hover::before { opacity: 1; }
+    .size-preview {
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 16px;
+      background: #FFF5FB;
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .size-preview img { display: block; }
+    .size-label {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem; font-weight: 700;
+      color: var(--dark); margin-bottom: 4px;
+    }
+    .size-desc { font-size: 0.78rem; color: #888; margin-bottom: 16px; letter-spacing: 0.5px; }
+    .dl-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--pink), var(--lavender));
+      color: white; font-size: 0.75rem; font-weight: 700;
+      letter-spacing: 1.5px; text-transform: uppercase;
+      padding: 8px 20px; border-radius: 30px;
+      text-decoration: none; border: none; cursor: pointer;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .dl-btn:hover { opacity: 0.85; transform: scale(1.04); }
+    .dl-btn.gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    }
+
+    /* Color palette */
+    .palette { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 60px; }
+    .swatch {
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      flex: 1; min-width: 100px;
+    }
+    .swatch-box {
+      width: 80px; height: 80px; border-radius: 50%;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+      transition: transform 0.2s;
+    }
+    .swatch-box:hover { transform: scale(1.1); }
+    .swatch-name { font-size: 0.75rem; font-weight: 700; color: var(--dark); }
+    .swatch-hex { font-size: 0.7rem; color: #999; font-family: monospace; }
+
+    /* Brand info */
+    .brand-info {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 30px;
+      margin-bottom: 60px;
+    }
+    @media (max-width: 600px) { .brand-info { grid-template-columns: 1fr; } }
+    .info-card {
+      background: white; border-radius: 16px;
+      border: 2px solid #f0e0f0; padding: 28px;
+    }
+    .info-card h3 {
+      font-family: 'Playfair Display', serif;
+      color: var(--pink); margin-bottom: 14px; font-size: 1.1rem;
+    }
+    .info-card p, .info-card li {
+      font-size: 0.9rem; line-height: 1.7; color: #555;
+    }
+    .info-card ul { padding-left: 18px; }
+    .info-card li { margin-bottom: 6px; }
+
+    footer {
+      text-align: center; padding: 30px;
+      border-top: 2px solid #f0e0f0;
+      color: #aaa; font-size: 0.8rem; letter-spacing: 1px;
+    }
+    footer span { color: var(--gold); }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>BrendaCakes</h1>
+  <div class="subtitle">✦ Brand Logo Assets ✦</div>
+</header>
+
+<main>
+
+  <!-- Hero Logo -->
+  <div class="logo-hero">
+    <div class="badge">Master Logo</div>
+    <img id="mainLogo" src="../logos/brendacakes-logo.svg" alt="BrendaCakes Logo"/>
+    <br/><br/>
+    <a class="dl-btn gold" href="../logos/brendacakes-logo.svg" download="brendacakes-logo.svg">⬇ Download SVG Master</a>
+  </div>
+
+  <!-- PNG Sizes -->
+  <h2 class="section-title"><span>✦</span> Logo Exports by Size</h2>
+  <div class="sizes-grid">
+
+    <div class="size-card">
+      <div class="size-preview">
+        <img src="../logos/brendacakes-logo.svg" width="128" height="128" alt="512px"/>
+      </div>
+      <div class="size-label">512 × 512</div>
+      <div class="size-desc">High-res · Print · Social</div>
+      <a class="dl-btn" href="../logos/brendacakes-logo-512.png" download="brendacakes-logo-512.png">⬇ PNG 512</a>
+    </div>
+
+    <div class="size-card">
+      <div class="size-preview">
+        <img src="../logos/brendacakes-logo.svg" width="96" height="96" alt="256px"/>
+      </div>
+      <div class="size-label">256 × 256</div>
+      <div class="size-desc">Web headers · App icons</div>
+      <a class="dl-btn" href="../logos/brendacakes-logo-256.png" download="brendacakes-logo-256.png">⬇ PNG 256</a>
+    </div>
+
+    <div class="size-card">
+      <div class="size-preview">
+        <img src="../logos/brendacakes-logo.svg" width="64" height="64" alt="128px"/>
+      </div>
+      <div class="size-label">128 × 128</div>
+      <div class="size-desc">Thumbnails · Avatars</div>
+      <a class="dl-btn" href="../logos/brendacakes-logo-128.png" download="brendacakes-logo-128.png">⬇ PNG 128</a>
+    </div>
+
+    <div class="size-card">
+      <div class="size-preview">
+        <img src="../logos/brendacakes-logo.svg" width="32" height="32" alt="32px"/>
+      </div>
+      <div class="size-label">32 × 32</div>
+      <div class="size-desc">Favicon · Browser tab</div>
+      <a class="dl-btn" href="../logos/brendacakes-favicon-32.png" download="brendacakes-favicon-32.png">⬇ Favicon</a>
+    </div>
+
+  </div>
+
+  <!-- Color Palette -->
+  <h2 class="section-title"><span>✦</span> Brand Color Palette</h2>
+  <div class="palette">
+    <div class="swatch">
+      <div class="swatch-box" style="background:#FF6EB4;"></div>
+      <div class="swatch-name">Candy Pink</div>
+      <div class="swatch-hex">#FF6EB4</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-box" style="background:#64C8FF;"></div>
+      <div class="swatch-name">Sky Blue</div>
+      <div class="swatch-hex">#64C8FF</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-box" style="background:#FFD700;"></div>
+      <div class="swatch-name">Gold</div>
+      <div class="swatch-hex">#FFD700</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-box" style="background:#7FFFD4;"></div>
+      <div class="swatch-name">Mint</div>
+      <div class="swatch-hex">#7FFFD4</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-box" style="background:#C8A0FF;"></div>
+      <div class="swatch-name">Lavender</div>
+      <div class="swatch-hex">#C8A0FF</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-box" style="background:#FF8C69;"></div>
+      <div class="swatch-name">Coral</div>
+      <div class="swatch-hex">#FF8C69</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-box" style="background:#3D1A5C; border: 1px solid #eee;"></div>
+      <div class="swatch-name">Plum Dark</div>
+      <div class="swatch-hex">#3D1A5C</div>
+    </div>
+  </div>
+
+  <!-- Brand Info -->
+  <h2 class="section-title"><span>✦</span> Brand Guidelines</h2>
+  <div class="brand-info">
+    <div class="info-card">
+      <h3>Logo Concept</h3>
+      <p>A whimsical unicorn wearing a baker's apron — embodying the magical, joyful spirit of BrendaCakes. The unicorn's rainbow mane reflects the full candy color palette, while gold accents suggest premium quality and celebration.</p>
+    </div>
+    <div class="info-card">
+      <h3>Typography</h3>
+      <ul>
+        <li><strong>Display:</strong> Playfair Display (serif) — for headings and the wordmark</li>
+        <li><strong>Body:</strong> Lato — clean, friendly for descriptions and UI</li>
+        <li>Minimum heading size: 18px</li>
+        <li>Always use white or plum on colored backgrounds</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>Logo Usage Rules</h3>
+      <ul>
+        <li>Minimum size: 64px width on screen</li>
+        <li>Clear space: 10% of logo width on all sides</li>
+        <li>Use SVG for print & large format</li>
+        <li>Do not stretch, skew, or recolor</li>
+        <li>Do not place on busy backgrounds</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>Brand Voice</h3>
+      <ul>
+        <li>Warm, celebratory, handcrafted</li>
+        <li>Playful but not childish</li>
+        <li>Approachable and personal</li>
+        <li>Every cake tells a story</li>
+        <li>Magic in every bite ✦</li>
+      </ul>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 <span>BrendaCakes.com</span> · All Rights Reserved · Brand Assets</p>
+</footer>
+
+</body>
+</html>
